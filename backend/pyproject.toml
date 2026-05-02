@@ -1,0 +1,21 @@
+[project]
+name = "drishticore"
+version = "0.1.0"
+description = "DrishtiCore — modular insight chatbot backend (T-SQL over SQL Server)"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "SIM"]
+ignore = ["E501"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
